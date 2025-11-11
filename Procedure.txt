@@ -1,0 +1,87 @@
+
+---
+
+ ✅ SUPER SIMPLE STEPS
+
+ 1) Install Google Cloud SDK
+
+Download Google Cloud SDK from here →
+[https://cloud.google.com/sdk](https://cloud.google.com/sdk)
+
+Install it → open terminal → run:
+
+```
+gcloud init
+```
+
+Login when browser opens.
+
+---
+
+ 2) Create / select your project
+
+```
+gcloud config set project YOUR_PROJECT_ID
+```
+
+---
+
+ 3) Create App Engine
+
+```
+gcloud app create
+```
+
+(Choose any region)
+
+---
+
+ 4) Create a tiny Python app
+
+Make a folder:
+
+```
+mkdir hello && cd hello
+```
+
+Create main.py:
+
+```python
+def app(environ, start_response):
+    start_response('200 OK', [('Content-Type', 'text/plain')])
+    return [b"Hello World from App Engine!"]
+```
+
+Create app.yaml:
+
+```yaml
+runtime: python39
+entrypoint: gunicorn -b :$PORT main:app
+```
+
+Create requirements.txt:
+
+```
+gunicorn
+```
+
+---
+
+ 5) Deploy
+
+```
+gcloud app deploy
+```
+
+---
+
+ 6) Open your app
+
+```
+gcloud app browse
+```
+
+✅ Done.
+You now have a Google App Engine Python “Hello World” deployed.
+
+
