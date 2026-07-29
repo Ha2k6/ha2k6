@@ -50,7 +50,7 @@ Location    : Tamil Nadu, India
 Status      : Building cool things...
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
+<pre>
 $ tree skills/
 
 skills
@@ -90,7 +90,7 @@ skills
     ├── MySQL
     ├── PostgreSQL
     └── MongoDB
-
+</pre>
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 $ cat current_projects.txt
@@ -160,7 +160,7 @@ $ github-stats
 </p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
+<pre>
 $ activity
 
           Commits
@@ -169,15 +169,15 @@ $ activity
       ████    │
    ████████   │
 ██████████████┼────────────────────────► Time
-
+</pre>
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 $ connect
 
-GitHub    : https://github.com/YOUR_USERNAME
-Portfolio : https://YOUR_DOMAIN
-LinkedIn  : https://linkedin.com/in/YOUR_USERNAME
-Email     : your@email.com
+GitHub    : https://github.com/ha2k6
+Portfolio : https://magw.me/
+LinkedIn  : https://linkedin.com/in/mageswaranm
+Email     : subbu020283@gmail.com
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
